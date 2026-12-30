@@ -32,8 +32,11 @@ Dev4te has two parts. **The app** is the editor and the window onto your hosts. 
 
 ```sh
 brew tap gt3ro/dev4te https://github.com/gt3ro/dev4te
+brew trust gt3ro/dev4te
 brew install --cask dev4te
 ```
+
+Homebrew asks you to trust a tap that is not its own before it installs from it; that is the second line.
 
 ## Free, and what is paid
 
