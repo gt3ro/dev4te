@@ -28,7 +28,7 @@ Dev4te has two parts. **The app** is the editor and the window onto your hosts. 
 | Android | [Dev4te on Google Play](https://play.google.com/store/apps/details?id=app.dev4te.android) |
 | The host, on a Mac or a Linux machine | `curl -fsSL https://dev4te.app/install.sh \| sh` ([read the script](https://dev4te.app/install.sh)) |
 
-### Homebrew (macOS, the app)
+### Homebrew (macOS, the app and the host)
 
 ```sh
 brew tap gt3ro/dev4te https://github.com/gt3ro/dev4te
@@ -36,7 +36,7 @@ brew trust gt3ro/dev4te
 brew install --cask dev4te
 ```
 
-Homebrew asks you to trust a tap that is not its own before it installs from it; that is the second line.
+Homebrew asks you to trust a tap that is not its own before it installs from it; that is the second line. These three commands install the app and, on a Mac with Apple silicon, the host for your user. A host already on your Mac, installed any way, is left as it is. To take only the app: `HOMEBREW_DEV4TE_NO_HOST=1 brew install --cask dev4te`.
 
 ## Free, and what is paid
 
