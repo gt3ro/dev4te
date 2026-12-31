@@ -3,8 +3,8 @@
 # Dev4te for macOS: the app, and the host where none is there yet (https://dev4te.app). The version and the checksum
 # are those of the download page.
 cask "dev4te" do
-  version "1.1.0"
-  sha256 "67752ee594dcc0d9d1a37907415c348be7f885a4794e1375cfba1c63507cfe22"
+  version "1.2.0"
+  sha256 "fd01ed5f774a6834e34a3350b8f31aeed783c2e7b7c9629eb3d5c0c8ffa9eacb"
 
   url "https://dev4te.app/get/editions/v1/#{version}/dev4te-macos.dmg"
   name "Dev4te"
@@ -30,7 +30,7 @@ cask "dev4te" do
 
     # SHA-256 of the host's kit for Apple silicon of THIS version (dev4te-host-macos-arm64.zip). It changes with
     # `version`: at every release it takes the value of that file in the site's list of files, like `sha256` above.
-    host_sha256 = "a1e569238c12c10934afdcae3de470cd8b03119d1f92ce58a1b3e1717b415c46"
+    host_sha256 = "72465384da849f294ff535978040bc27e74e3a00ca7c20a7d5811da657da3d0a"
     by_hand = "curl -fsSL https://dev4te.app/install.sh | sh"
 
     home = Dir.home
